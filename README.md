@@ -2,6 +2,8 @@
 
 Lar oss sende meldinger på rapiden for hånd, bak innlogging og med sporing av hvem som sendte hva og hvorfor.
 
+Imaget heter `sp-spout` som repoet, men Nais-applikasjonen heter av historiske grunner `spout` og ikke `sp-spout`.
+
 ## Hva appen gjør
 
 Spout er en nettside der du limer inn en JSON-melding, skriver en begrunnelse og sender meldingen ut på rapiden. Du kan sende én melding eller flere samtidig.

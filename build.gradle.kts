@@ -7,7 +7,7 @@ sykepengerDeployable {
 }
 
 dependencies {
-    implementation(libs.sykepengerLibs.logging)
+    implementation(libs.sp.libs.logging)
     implementation(libs.logback.syslog4j)
 
     implementation(libs.bundles.ktor.server)
