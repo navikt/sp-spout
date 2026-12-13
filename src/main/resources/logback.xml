@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <!-- Audit-loggen er en egen compliance-kanal (CEF-format til syslog), ikke vanlig applikasjonslogging,
-         og skal derfor fortsatt gå utenom sykepenger-libs/logging sitt oppsett. -->
+         og skal derfor fortsatt gå utenom sp-libs/logging sitt oppsett. -->
     <appender name="auditLogger" class="com.papertrailapp.logback.Syslog4jAppender">
         <layout class="ch.qos.logback.classic.PatternLayout">
             <pattern>%m%n%xEx</pattern>
