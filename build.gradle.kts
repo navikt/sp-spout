@@ -8,7 +8,6 @@ sykepengerDeployable {
 
 dependencies {
     implementation(libs.sp.libs.logging)
-    implementation(libs.logback.syslog4j)
 
     implementation(libs.bundles.ktor.server)
 
