@@ -1,5 +1,5 @@
 [versions]
-ktor = "3.6.2"
+ktor = "3.6.3"
 sykepengerGradlePlugins = "20261214.0829"
 
 [libraries]
@@ -11,7 +11,7 @@ ktor-server-test-host = { module = "io.ktor:ktor-server-test-host", version.ref 
 
 jackson-module-kotlin = { module = "tools.jackson.module:jackson-module-kotlin" }
 kafka-clients = "org.apache.kafka:kafka-clients:4.4.0"
-opentelemetry-api = "io.opentelemetry:opentelemetry-api:1.69.0"
+opentelemetry-api = "io.opentelemetry:opentelemetry-api:1.69.1"
 
 sp-libs-logging = "no.nav.sykepenger.libs:sp-libs-logging:20261223.1418"
 
